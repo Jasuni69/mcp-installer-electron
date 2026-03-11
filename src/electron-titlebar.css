@@ -1,0 +1,9 @@
+/* Make the drag region actually drag the electron window */
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+/* Make sure child elements don't block dragging unless explicit */
+.drag-region * {
+  -webkit-app-region: no-drag;
+}

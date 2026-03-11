@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #1e1e2e;
+  --color-card: #252536;
+  --color-cardBorder: #313244;
+  --color-fg: #cdd6f4;
+  --color-accent: #89b4fa;
+  --color-warn: #f38ba8;
+  --color-ok: #a6e3a1;
+  --color-muted: #9399b2;
+  --color-overlay: #45475a;
+  --color-surface: #313244;
+  --color-darkBG: #181825;
+  --color-baseDark: #11111b;
+  --color-tealAuth: #89dceb;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    user-select: none;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Custom scrollbar for log windows and long content */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background-color: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-surface);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-overlay);
+}
